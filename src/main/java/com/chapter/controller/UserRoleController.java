@@ -18,14 +18,14 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 @RequestMapping("/api/userRole")
 @RequiredArgsConstructor
-public class UsuarioRolController {
+public class UserRoleController {
 
   private final UserRoleService usuarioRolService;
   private final EmailServiceImpl emailService;
   private final AuditServiceImpl auditService;
 
   @PostMapping
-  public ResponseEntity<BaseResponse<List<NotificationDTO>>> asignarRolAUsuario(
+  public ResponseEntity<BaseResponse<List<NotificationDTO>>> saveRoleUser(
       @Valid @RequestBody UserRoleDTO usuarioRolDTO) {
 
     usuarioRolService.addObserver(auditService);

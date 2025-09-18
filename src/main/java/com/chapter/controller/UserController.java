@@ -16,17 +16,17 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 @RequestMapping("/api/user")
 @RequiredArgsConstructor
-public class UsuarioController {
+public class UserController {
 
     private final UserService usuarioService;
 
     @PostMapping
-    public ResponseEntity<BaseResponse<UserDTO>> crearUsuario(@Valid @RequestBody UserDTO usuarioDTO) {
+    public ResponseEntity<BaseResponse<UserDTO>> save(@Valid @RequestBody UserDTO usuarioDTO) {
         return ResponseEntity.ok(usuarioService.save(usuarioDTO));
     }
 
     @GetMapping
-    public ResponseEntity<BaseResponse<List<UserDTO>>> listarTodosLosUsuarios() {
+    public ResponseEntity<BaseResponse<List<UserDTO>>> findAll() {
         return ResponseEntity.ok(usuarioService.findAll());
     }
 }
