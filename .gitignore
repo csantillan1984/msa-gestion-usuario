@@ -1,0 +1,66 @@
+# Java
+*.class
+
+# Logs
+*.log
+logs/
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Maven (por si acaso)
+target/
+
+# Directorios de salida comunes
+out/
+bin/
+
+# Config locales de Spring (no subir credenciales locales)
+application-local.properties
+application-local.yml
+
+# Bases de datos embebidas
+*.h2.db
+*.mv.db
+
+# IDEs
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+.apt_generated/
+
+# NetBeans
+/nbproject/private/
+/build/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Cobertura / reports
+oj-reports/
+coverage/
+*.exec
+jacoco.exec
+
+# Otros temporales
+*.swp
+*.swo
+~$*
